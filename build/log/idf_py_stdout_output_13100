@@ -1,0 +1,2969 @@
+ets Jun  8 2016 00:22:57
+
+r�ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (35) boot: chip revision: v1.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (792) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Espeando WiFi...[0m
+[0;32mI (822) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (822) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (832) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (852) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW 852) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3262) PROD_APP: WiFi descnetado, reconectando...[0m
+[0;32mI (3272) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,>, prof:1, snd_ch_cfg:00[0m
+[0;32mI (3272) wifi:stat: iit -> auth (0xb0)[0m
+[0;32mI (3282) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3292) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (4292) wifi:state: ru -> init (0xf00)[0m
+[0;32mI (4302) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;3mW (4302) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (6722) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;32mI (6732) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (6732) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (6742) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (6752) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (6772) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (6772) wifi:security: WPA2-PSK, phy: bgn, rssi: -59[0m
+[0;32mI (6782) wifi:pm start, type: 1[0m
+
+[0;32mI (6782) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (6792) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (6792) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (7792) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (7792) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (7802) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (7802) main_task: Returned from app_main()[0m
+[0;32mI (12802) mqtt_client: Client force reconnect requested[0m
+[0;33mW (12802) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (22802) mqtt_client: Client force reconnect requested[0m
+[0;33mW (22802) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (23032) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (23032) mqtt_client: MQTT connect failed[0m
+[0;33mW (23032) PROD_APP: MQTT desconectado[0m
+[0;32mI (42802) mqtt_client: Client force reconnect requested[0m
+[0;33mW (42802) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (47802) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (47802) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (47802) task_wdt: Tasks currently running:[0m
+[0;31mE (47802) task_wdt: CPU 0: tiT[0m
+[0;31mE (47802) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (47802) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x4012E76E:0x3FFBCFB0 0x4012E9AB:0x3FFBCFD0 0x4012F2CF:0x3FFBCFF0 0x4012F32B:0x3FFBD010 0x40135FF9:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (47802) task_wdt: Aborting.[0m
+[0;31mE (47802) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (822) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state:assoc -> run (0x10)[0m
+[0;32mI (832) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (852) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (852) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3262) PROD_APP: Wii econectado, reconectando...[0m
+[0;32mI (3272) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3272) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3292) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3302) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3322) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3322) wifi:security: WPA2-PSK, phy: bgn, rssi: -63[0m
+[0;32mI (3322) wifi:pm start, type: 1[0m
+
+[0;32mI (3322) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3352) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3352) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4342) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4342) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (4352) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4352) main_task: Returned from app_main()[0m
+[0;32mI (9352) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9352) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;33mW (17072) mqtt_client: Connection refused, server unavailable[0m
+[0;31mE (17072) mqtt_client: MQTT connect failed[0m
+[0;33mW (17082) PROD_APP: MQTT desconectado[0m
+[0;32mI (19352) mqtt_client: Client force reconnect requested[0m
+[0;32mI (19352) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (24352) mqtt_client: Client force reconnect requested[0m
+[0;33mW (24352) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (34352) mqtt_client: Client force reconnect requested[0m
+[0;33mW (34352) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (34542) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (34542) mqtt_client: MQTT connect failed[0m
+[0;33mW (34542) PROD_APP: MQTT desconectado[0m
+[0;32mI (54352) mqtt_client: Client force reconnect requested[0m
+[0;33mW (54352) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (64342) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (64342) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (64342) task_wdt: Tasks currently running:[0m
+[0;31mE (64342) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (64342) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (64342) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x400881F3:0x3FFBB150 0x400D3713:0x3FFBB170 0x4008B09D:0x3FFBB190 0x40089FD9:0x3FFBB1B0
+
+[0;31mE (64342) task_wdt: Aborting.[0m
+[0;31mE (64342) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (812) wifistate: init -> auth (0xb0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (832) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (842) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta<60>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (842) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3252) PROD_APP: WiFi descoectado, reconectando...[0m
+[0;32mI (3262) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3262) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3282) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3292) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3312) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3312) wifi:security: WPA2-PSK, phy: bgn, rssi: -59[0m
+[0;32mI (3322) wifi:pm start, type: 1[0m
+
+[0;32mI (322) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3332) wifi:dp: 2, bi: 102400, li 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3332) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4332) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4332) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (434) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4342) main_task: Returned from app_main()[0m
+[0;32mI (9342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9342) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (19342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (19342) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (19402) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (19402) mqtt_client: MQTT connect failed[0m
+[0;33mW (19402) PROD_APP: MQTT desconectado[0m
+[0;32mI (39342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (39342) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (44342) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (44342) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (44342) task_wdt: Tasks currently running:[0m
+[0;31mE (44342) task_wdt: CPU 0: tiT[0m
+[0;31mE (44342) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (44342) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x4000BFED:0x3FFBCE10 0x4008A37B:0x3FFBCE20 0x4008E522:0x3FFBCE40 0x4008E56E:0x3FFBCE60 0x400821F5:0x3FFBCE80 0x40082301:0x3FFBCEA0 0x40082331:0x3FFBCED0 0x40081FF0:0x3FFBCEF0 0x40082025:0x3FFBCF10 0x40091275:0x3FFBCF30 0x4012F50C:0x3FFBCF50 0x4012F59F:0x3FFBCF70 0x4012F60A:0x3FFBCF90 0x40135E45:0x3FFBCFB0 0x40135F02:0x3FFBCFD0 0x4012F309:0x3FFBCFF0 0x4012F32B:0x3FFBD010 0x40135FF9:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (44342) task_wdt: Aborting.[0m
+[0;31mE (44342) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+I (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (792) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (812) wifi:sate: init -> auth (0xb0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (832) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (842) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta<,>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW(842) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3252) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;32mI (3272) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3272) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3282) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3292) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3312) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3312) wifi:security: WPA2-PSK, phy: bgn, rssi: -55[0m
+[0;32mI (3312) wifi:pm start, type: 1[0m
+
+[0;32mI (3312) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3322) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3332) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4332) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4332) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (4342) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4342) main_task: Returned from app_main()[0m
+[0;32mI (9342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9342) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;33mW (18392) mqtt_client: Connection refused, server unavailable[0m
+[0;31mE (18392) mqtt_client: MQTT connect failed[0m
+[0;33mW (18392) PROD_APP: MQTT desconectado[0m
+[0;32mI (19342) mqtt_client: Client force reconnect requested[0m
+[0;32mI (19342) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (24342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (24342) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (34342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (34342) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (34622) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (34622) mqtt_client: MQTT connect failed[0m
+[0;33mW (34622) PROD_APP: MQTT desconectado[0m
+[0;32mI (54342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (54342) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (64332) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (64332) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (64332) task_wdt: Tasks currently running:[0m
+[0;31mE (64332) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (64332) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (64332) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x400881F3:0x3FFBB150 0x400D3713:0x3FFBB170 0x4008B09D:0x3FFBB190 0x40089FD9:0x3FFBB1B0
+
+[0;31mE (64332) task_wdt: Aborting.[0m
+[0;31mE (64332) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (872) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (872) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (882) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (892) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (892) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (902) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (90) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3312) PROD_APP: WiF dsconectado, reconectando...[0m
+[0;32mI (3322) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3322) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3342) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3352) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3372) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3372) wifi:security: WPA2-PSK, phy: bgn, rssi: -59[0m
+[0;32mI (3372) wifi:pm start, type: 1[0m
+
+[0;32mI (3372) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3422) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3422) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4382) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4382) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (4392) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4392) main_task: Returned from app_main()[0m
+[0;32mI (9392) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9392) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (19392) mqtt_client: Client force reconnect requested[0m
+[0;33mW (19392) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (19462) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (19462) mqtt_client: MQTT connect failed[0m
+[0;33mW (19462) PROD_APP: MQTT desconectado[0m
+[0;32mI (39392) mqtt_client: Client force reconnect requested[0m
+[0;33mW (39392) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (44382) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (44382) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (44382) task_wdt: Tasks currently running:[0m
+[0;31mE (44382) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (44382) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (44382) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x400881F3:0x3FFBB150 0x400D3713:0x3FFBB170 0x4008B09D:0x3FFBB190 0x40089FD9:0x3FFBB1B0
+
+[0;31mE (44382) task_wdt: Aborting.[0m
+[0;31mE (44382) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;3mI(802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (812) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (982) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (982) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1002) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (1002) wifi:security: WPA2-PSK, phy: bgn, rssi: -57[0m
+[0;32mI (1002) wifi:pm start, type: 1[0m
+
+[0;32mI (002) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1042) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (1042) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (2012) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (2012) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (2022) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (2022) main_task: Returned from app_main()[0m
+[0;32mI (7022) mqtt_client: Client force reconnect requested[0m
+[0;33mW (7022) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (17022) mqtt_client: Client force reconnect requested[0m
+[0;33mW (17022) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (17292) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (17292) mqtt_client: MQTT connect failed[0m
+[0;33mW (17292) PROD_APP: MQTT desconectado[0m
+[0;32mI (37022) mqtt_client: Client force reconnect requested[0m
+[0;33mW (37022) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (42022) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (42022) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (42022) task_wdt: Tasks currently running:[0m
+[0;31mE (42022) task_wdt: CPU 0: tiT[0m
+[0;31mE (42022) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (42022) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x40081FF2:0x3FFBCEF0 0x40082025:0x3FFBCF10 0x40091275:0x3FFBCF30 0x4012F50C:0x3FFBCF50 0x4012F59F:0x3FFBCF70 0x4012F60A:0x3FFBCF90 0x40135E45:0x3FFBCFB0 0x40135F02:0x3FFBCFD0 0x4012F309:0x3FFBCFF0 0x4012F32B:0x3FFBD010 0x40135FF9:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (42022) task_wdt: Aborting.[0m
+[0;31mE (42022) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (822) wifi:new:<6,0>, old:<1,0>, ap<55,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (822) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (832) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (832) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (852) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0> prf:1, snd_ch_cfg:0x0[0m
+[0;33mW (852) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3262) PROD_APP: WiFidesconectado, reconectando...[0m
+[0;32mI (3272) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3272) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3372) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3372) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (4382) wifi:state: run -> init (0xf00)[0m
+[0;32mI (4392) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (4392) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (6802) PROD_APP: WiFidesonectado, reconectando...[0m
+[0;32mI (6812) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (6812) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (6822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (6832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (6852) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (6852) wifi:security: WPA2-PSK, phy: bgn, rssi: -50[0m
+[0;32mI (6852) wifi:pm start, type: 1[0m
+
+[0;32mI (6852) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (6862) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (6872) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (7882) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (7882) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (7892) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (7892) main_task: Returned from app_main()[0m
+[0;32mI (12892) mqtt_client: Client force reconnect requested[0m
+[0;33mW (12892) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (22892) mqtt_client: Client force reconnect requested[0m
+[0;33mW (22892) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (22952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (22952) mqtt_client: MQTT connect failed[0m
+[0;33mW (22952) PROD_APP: MQTT desconectado[0m
+[0;32mI (42892) mqtt_client: Client force reconnect requested[0m
+[0;33mW (42892) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (47892) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (47892) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (47892) task_wdt: Tasks currently running:[0m
+[0;31mE (47892) task_wdt: CPU 0: tiT[0m
+[0;31mE (47892) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (47892) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x40135FC5:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (47892) task_wdt: Aborting.[0m
+[0;31mE (47892) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, a:<55,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (822) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1012) wifi:stae:auh -> assoc (0x0)[0m
+[0;32mI (1022) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1032) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (1042) wifi:security: WPA2-PSK, phy: bgn, rssi: -48[0m
+[0;32mI (1042) wifi:pm start, type: 1[0m
+
+[0;32mI (1042) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1082) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (1082) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (2052) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (2052) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (2062) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (2062) main_task: Returned from app_main()[0m
+[0;32mI (7062) mqtt_client: Client force reconnect requested[0m
+[0;33mW (7062) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (17062) mqtt_client: Client force reconnect requested[0m
+[0;33mW (17062) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (17322) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (17322) mqtt_client: MQTT connect failed[0m
+[0;33mW (17322) PROD_APP: MQTT desconectado[0m
+[0;32mI (37062) mqtt_client: Client force reconnect requested[0m
+[0;33mW (37062) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (42052) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (42052) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (42052) task_wdt: Tasks currently running:[0m
+[0;31mE (42052) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (42052) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (42052) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x400881F3:0x3FFBB150 0x400D3713:0x3FFBB170 0x4008B09D:0x3FFBB190 0x40089FD9:0x3FFBB1B0
+
+[0;31mE (42052) task_wdt: Aborting.[0m
+[0;31mE (42052) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (792) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802 POD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+I (812) wifi:state: init -> auth (0xb0)
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (852) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (852) wifi:security: WPA2-PSK, phy: bgn, rssi: -50[0m
+[0;32mI (852) wifi:pm start, type: 1[0m
+
+ (82) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+[0;32mI (932) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (932) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (1862) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (1862) POD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (1872) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (1872) main_task: Returned from app_main()[0m
+[0;32mI (6872) mqtt_client: Client force reconnect requested[0m
+[0;33mW (6872) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (16872) mqtt_client: Client force reconnect requested[0m
+[0;33mW (16872) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (16942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (16942) mqtt_client: MQTT connect failed[0m
+[0;33mW (16942) PROD_APP: MQTT desconectado[0m
+[0;32mI (36872) mqtt_client: Client force reconnect requested[0m
+[0;33mW (36872) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (41872) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (41872) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (41872) task_wdt: Tasks currently running:[0m
+[0;31mE (41872) task_wdt: CPU 0: tiT[0m
+[0;31mE (41872) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (41872) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x4000BFED:0x3FFBCE10 0x4008A37B:0x3FFBCE20 0x4008E522:0x3FFBCE40 0x4008E56E:0x3FFBCE60 0x400821F5:0x3FFBCE80 0x40082301:0x3FFBCEA0 0x40082331:0x3FFBCED0 0x40081FF0:0x3FFBCEF0 0x40082025:0x3FFBCF10 0x40091275:0x3FFBCF30 0x4012F50C:0x3FFBCF50 0x4012F59F:0x3FFBCF70 0x4012F60A:0x3FFBCF90 0x40135E45:0x3FFBCFB0 0x40135F02:0x3FFBCFD0 0x4012F309:0x3FFBCFF0 0x4012F32B:0x3FFBD010 0x40135FF9:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (41872) task_wdt: Aborting.[0m
+[0;31mE (41872) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (812) wifi:stae: init -> auth (0xb0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (852) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (852) wifi:security: WPA2-PSK, phy: bgn, rssi: -50[0m
+[0;32mI (852) wifi:pm start, type: 1[0m
+
+[0;32mI (852) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (932) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (932) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (1862) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (1862) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (1872) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (1872) main_task: Returned from app_main()[0m
+[0;32mI (6872) mqtt_client: Client force reconnect requested[0m
+[0;33mW (6872) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;33mW (15482) mqtt_client: Connection refused, server unavailable[0m
+[0;31mE (15482) mqtt_client: MQTT connect failed[0m
+[0;33mW (15482) PROD_APP: MQTT desconectado[0m
+[0;32mI (16872) mqtt_client: Client force reconnect requested[0m
+[0;32mI (16872) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (21872) mqtt_client: Client force reconnect requested[0m
+[0;33mW (21872) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (31872) mqtt_client: Client force reconnect requested[0m
+[0;33mW (31872) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (32132) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (32132) mqtt_client: MQTT connect failed[0m
+[0;33mW (32132) PROD_APP: MQTT desconectado[0m
+[0;32mI (51872) mqtt_client: Client force reconnect requested[0m
+[0;33mW (51872) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (61872) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (61872) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (61872) task_wdt: Tasks currently running:[0m
+[0;31mE (61872) task_wdt: CPU 0: tiT[0m
+[0;31mE (61872) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (61872) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x4012F2FD:0x3FFBCFF0 0x4012F32B:0x3FFBD010 0x40135FF9:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (61872) task_wdt: Aborting.[0m
+[0;31mE (61872) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (792) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32I 802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (812) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (832) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (842) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (842) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3252) PROD_APP: WiFi esconectado, reconectando...[0m
+[0;32mI (3262) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3262) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3282) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3292) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3312) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3312) wifi:security: WPA2-PSK, phy: bgn, rssi: -54[0m
+[0;32mI (3312) wifi:pm start, type: 1[0m
+
+[0;32mI (3312) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3392) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3402) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4322) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4322) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (4332) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4332) main_task: Returned from app_main()[0m
+[0;32mI (9332) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9332) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (19332) mqtt_client: Client force reconnect requested[0m
+[0;33mW (19332) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (19402) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (19402) mqtt_client: MQTT connect failed[0m
+[0;33mW (19402) PROD_APP: MQTT desconectado[0m
+[0;32mI (39332) mqtt_client: Client force reconnect requested[0m
+[0;33mW (39332) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (44332) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (44332) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (44332) task_wdt: Tasks currently running:[0m
+[0;31mE (44332) task_wdt: CPU 0: tiT[0m
+[0;31mE (44332) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (44332) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x40135FCB:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (44332) task_wdt: Aborting.[0m
+[0;31mE (44332) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (792) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (822) wifi:sate: init -> auth (0xb0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (842) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (852) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (852) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3262) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;32mI (3272) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3272) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3292) wifi:tae: auth -> assoc (0x0)[0m
+[0;32mI (3302) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3322) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3322) wifi:security: WPA2-PSK, phy: bgn, rssi: -55[0m
+[0;32mI (3322) wifi:pm start, type: 1[0m
+
+[0;32mI (3322) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3332) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3342) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4352) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4352) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (4362) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4362) main_task: Returned from app_main()[0m
+[0;32mI (9362) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9362) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;33mW (19312) mqtt_client: Connection refused, server unavailable[0m
+[0;31mE (19312) mqtt_client: MQTT connect failed[0m
+[0;33mW (19312) PROD_APP: MQTT desconectado[0m
+[0;32mI (19362) mqtt_client: Client force reconnect requested[0m
+[0;32mI (19362) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (24362) mqtt_client: Client force reconnect requested[0m
+[0;33mW (24362) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (34362) mqtt_client: Client force reconnect requested[0m
+[0;33mW (34362) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (34412) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (34412) mqtt_client: MQTT connect failed[0m
+[0;33mW (34412) PROD_APP: MQTT desconectado[0m
+[0;32mI (54362) mqtt_client: Client force reconnect requested[0m
+[0;33mW (54362) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (64352) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (64352) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (64352) task_wdt: Tasks currently running:[0m
+[0;31mE (64352) task_wdt: CPU 0: esp_timer[0m
+[0;31mE (64352) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (64352) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x4008A37B:0x3FFB9B20 0x400859DA:0x3FFB9B40 0x4012ACB3:0x3FFB9B60 0x4012ACC9:0x3FFB9B90 0x40089FD9:0x3FFB9BB0
+
+[0;31mE (64352) task_wdt: Aborting.[0m
+[0;31mE (64352) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (822) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (882) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (882) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (902) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (902) wifi:security: WPA2-PSK, phy: bgn, rssi: -51[0m
+[0;32mI (902) wifi:pm start, type: 1[0m
+
+[0;32mI (02) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (952) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (952) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (1912) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (1912) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (1922) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (1922) main_task: Returned from app_main()[0m
+[0;32mI (6922) mqtt_client: Client force reconnect requested[0m
+[0;33mW (6922) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;33mW (15082) mqtt_client: Connection refused, server unavailable[0m
+[0;31mE (15082) mqtt_client: MQTT connect failed[0m
+[0;33mW (15092) PROD_APP: MQTT desconectado[0m
+[0;32mI (16922) mqtt_client: Client force reconnect requested[0m
+[0;32mI (16922) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (21922) mqtt_client: Client force reconnect requested[0m
+[0;33mW (21922) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (31922) mqtt_client: Client force reconnect requested[0m
+[0;33mW (31922) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (32012) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (32012) mqtt_client: MQTT connect failed[0m
+[0;33mW (32012) PROD_APP: MQTT desconectado[0m
+[0;32mI (51922) mqtt_client: Client force reconnect requested[0m
+[0;33mW (51922) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (61922) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (61922) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (61922) task_wdt: Tasks currently running:[0m
+[0;31mE (61922) task_wdt: CPU 0: tiT[0m
+[0;31mE (61922) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (61922) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x4000BFED:0x3FFBCEC0 0x4008A37B:0x3FFBCED0 0x400899C7:0x3FFBCEF0 0x4013EABE:0x3FFBCF30 0x4013EE02:0x3FFBCF50 0x4012F5C1:0x3FFBCF70 0x4012F60A:0x3FFBCF90 0x40135E45:0x3FFBCFB0 0x40135F02:0x3FFBCFD0 0x4012F309:0x3FFBCFF0 0x4012F32B:0x3FFBD010 0x40135FF9:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (61922) task_wdt: Aborting.[0m
+[0;31mE (61922) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;2mI (802) PROD_APP: Esperando WiFi...0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, a:255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (812) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (832) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (842) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0,prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (842) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3252) PROD_APP: WiF deconectado, reconectando...[0m
+[0;32mI (3262) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3262) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3282) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3292) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3312) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3312) wifi:security: WPA2-PSK, phy: bgn, rssi: -50[0m
+[0;32mI (3312) wifi:pm start, type: 1[0m
+
+[0;32mI (3312) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3342) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200u to 409600 us[0m
+[0;32mI (3342) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4322) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4322) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (4332) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4332) main_task: Returned from app_main()[0m
+[0;32mI (9332) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9332) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (19332) mqtt_client: Client force reconnect requested[0m
+[0;33mW (19332) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (19482) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (19482) mqtt_client: MQTT connect failed[0m
+[0;33mW (19482) PROD_APP: MQTT desconectado[0m
+[0;32mI (39332) mqtt_client: Client force reconnect requested[0m
+[0;33mW (39332) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (44332) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (44332) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (44332) task_wdt: Tasks currently running:[0m
+[0;31mE (44332) task_wdt: CPU 0: tiT[0m
+[0;31mE (44332) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (44332) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x4000BFED:0x3FFBCE10 0x4008A37B:0x3FFBCE20 0x4008E522:0x3FFBCE40 0x4008E56E:0x3FFBCE60 0x400821F5:0x3FFBCE80 0x40082301:0x3FFBCEA0 0x40082331:0x3FFBCED0 0x40081FF0:0x3FFBCEF0 0x40082025:0x3FFBCF10 0x40091275:0x3FFBCF30 0x4012F50C:0x3FFBCF50 0x4012F59F:0x3FFBCF70 0x4012F60A:0x3FFBCF90 0x40135E45:0x3FFBCFB0 0x40135F02:0x3FFBCFD0 0x4012F309:0x3FFBCFF0 0x4012F32B:0x3FFBD010 0x40135FF9:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (44332) task_wdt: Aborting.[0m
+[0;31mE (44332) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;3mI (802 PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (822) wifistate: init -> auth 0b0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (832) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (852) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (85) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3262) PROD_APP: WiF dsonectado, reconectando...[0m
+[0;32mI (3272) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3272) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3302) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3302) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3322) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3322) wifi:security: WPA2-PSK, phy: bgn, rssi: -50[0m
+[0;32mI (3332) wifi:pm start, type: 1[0m
+
+[0;32mI (3332) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3342) wifi:dp: 2, bi: 102400, li: 4, scale listen interval fom 307200 us to 409600 us[0m
+[0;32mI (3342) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4342) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4342) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (4352) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4352) main_task: Returned from app_main()[0m
+[0;32mI (9352) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9352) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;33mW (18612) mqtt_client: Connection refused, server unavailable[0m
+[0;31mE (18612) mqtt_client: MQTT connect failed[0m
+[0;33mW (18612) PROD_APP: MQTT desconectado[0m
+[0;32mI (19352) mqtt_client: Client force reconnect requested[0m
+[0;32mI (19352) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (24352) mqtt_client: Client force reconnect requested[0m
+[0;33mW (24352) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (34352) mqtt_client: Client force reconnect requested[0m
+[0;33mW (34352) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (34442) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (34442) mqtt_client: MQTT connect failed[0m
+[0;33mW (34442) PROD_APP: MQTT desconectado[0m
+[0;32mI (54352) mqtt_client: Client force reconnect requested[0m
+[0;33mW (54352) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (64352) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (64352) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (64352) task_wdt: Tasks currently running:[0m
+[0;31mE (64352) task_wdt: CPU 0: tiT[0m
+[0;31mE (64352) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (64352) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x40135F35:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (64352) task_wdt: Aborting.[0m
+[0;31mE (64352) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (812) wifi:sate: init -> auth (0xb0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (832) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (842) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33W (842) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3252) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;32mI (3262) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3262) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3282) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3292) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3312) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3312) wifi:security: WPA2-PSK, phy: bgn, rssi: -48[0m
+[0;32mI (3312) wifi:pm start, type: 1[0m
+
+ (3312) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+[0;32mI (3332) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3332) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4322) esp_netif_handlers: sta p: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4322) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (4332) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4332) main_task: Returned from app_main()[0m
+[0;32mI (9332) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9332) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (19332) mqtt_client: Client force reconnect requested[0m
+[0;33mW (19332) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (19382) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (19382) mqtt_client: MQTT connect failed[0m
+[0;33mW (19382) PROD_APP: MQTT desconectado[0m
+[0;32mI (39332) mqtt_client: Client force reconnect requested[0m
+[0;33mW (39332) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (44332) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (44332) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (44332) task_wdt: Tasks currently running:[0m
+[0;31mE (44332) task_wdt: CPU 0: tiT[0m
+[0;31mE (44332) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (44332) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x4013227B:0x3FFBCFD0 0x401327E7:0x3FFBCFF0 0x40135F3B:0x3FFBD010 0x40135FF9:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (44332) task_wdt: Aborting.[0m
+[0;31mE (44332) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32m (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (822) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (842) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (852) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33m (852) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3262) PROD_APP: WiFi decoectado, reconectando...[0m
+[0;32mI (3272) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3272) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3292) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3302) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3322) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3322) wifi:security: WPA2-PSK, phy: bgn, rssi: -48[0m
+[0;32mI (3332) wifi:pm start, type: 1[0m
+
+[0;32mI (3332) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3362) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3362) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4342) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4342) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (4352) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4352) main_task: Returned from app_main()[0m
+[0;32mI (9352) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9352) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (19352) mqtt_client: Client force reconnect requested[0m
+[0;33mW (19352) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (19422) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (19422) mqtt_client: MQTT connect failed[0m
+[0;33mW (19422) PROD_APP: MQTT desconectado[0m
+[0;32mI (39352) mqtt_client: Client force reconnect requested[0m
+[0;33mW (39352) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (44352) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (44352) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (44352) task_wdt: Tasks currently running:[0m
+[0;31mE (44352) task_wdt: CPU 0: tiT[0m
+[0;31mE (44352) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (44352) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x4000BFED:0x3FFBCE10 0x4008A37B:0x3FFBCE20 0x4008E522:0x3FFBCE40 0x4008E56E:0x3FFBCE60 0x400821F5:0x3FFBCE80 0x40082301:0x3FFBCEA0 0x40082331:0x3FFBCED0 0x40081FF0:0x3FFBCEF0 0x40082025:0x3FFBCF10 0x40091275:0x3FFBCF30 0x4012F50C:0x3FFBCF50 0x4012F59F:0x3FFBCF70 0x4012F60A:0x3FFBCF90 0x40135E45:0x3FFBCFB0 0x40135F02:0x3FFBCFD0 0x4012F309:0x3FFBCFF0 0x4012F32B:0x3FFBD010 0x40135FF9:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (44352) task_wdt: Aborting.[0m
+[0;31mE (44352) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (822) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1072) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1082) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1102) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (1102) wifi:security: WPA2-PSK, phy: bgn, rssi: -61[0m
+[0;32mI (1102) wifi:pm start, type: 1[0m
+
+[0;32mI (1102) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1192) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (1192) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (2122) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (2122) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (2132) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (2132) main_task: Returned from app_main()[0m
+[0;32mI (7132) mqtt_client: Client force reconnect requested[0m
+[0;33mW (7132) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;33mW (15642) mqtt_client: Connection refused, server unavailable[0m
+[0;31mE (15642) mqtt_client: MQTT connect failed[0m
+[0;33mW (15642) PROD_APP: MQTT desconectado[0m
+[0;32mI (17132) mqtt_client: Client force reconnect requested[0m
+[0;32mI (17132) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (22132) mqtt_client: Client force reconnect requested[0m
+[0;33mW (22132) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (32132) mqtt_client: Client force reconnect requested[0m
+[0;33mW (32132) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (32192) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (32192) mqtt_client: MQTT connect failed[0m
+[0;33mW (32192) PROD_APP: MQTT desconectado[0m
+[0;32mI (52132) mqtt_client: Client force reconnect requested[0m
+[0;33mW (52132) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (62132) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (62132) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (62132) task_wdt: Tasks currently running:[0m
+[0;31mE (62132) task_wdt: CPU 0: tiT[0m
+[0;31mE (62132) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (62132) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x4012F613:0x3FFBCF90 0x40135E45:0x3FFBCFB0 0x40135F02:0x3FFBCFD0 0x4012F309:0x3FFBCFF0 0x4012F32B:0x3FFBD010 0x40135FF9:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (62132) task_wdt: Aborting.[0m
+[0;31mE (62132) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (792) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;2m (02) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (812) wifi:tate: init -> auth(0x0[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (832) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (842) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (842) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3252) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;32mI (3262) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3262) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3282) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3292) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3312) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3312) wifi:security: WPA2-PSK, phy: bgn, rssi: -50[0m
+[0;32mI (3322) wifi:pm start, type: 1[0m
+
+[0;32mI (3322) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3392) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3392) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4332) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4332) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (4342) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4342) main_task: Returned from app_main()[0m
+[0;32mI (9342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9342) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (19342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (19342) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (19432) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (19432) mqtt_client: MQTT connect failed[0m
+[0;33mW (19432) PROD_APP: MQTT desconectado[0m
+[0;32mI (39342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (39342) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (44342) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (44342) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (44342) task_wdt: Tasks currently running:[0m
+[0;31mE (44342) task_wdt: CPU 0: tiT[0m
+[0;31mE (44342) task_wdt: CPU 1: telemetry_task[0m
+[0;31mE (44342) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x4013EDCD:0x3FFBD030 0x4012DEBA:0x3FFBD050 0x4012DF76:0x3FFBD070 0x40089FD9:0x3FFBD0A0
+
+[0;31mE (44342) task_wdt: Aborting.[0m
+[0;31mE (44342) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (812) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (832) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (842) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:x0[0m
+[0;33mW (842) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3252) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;32mI (3262) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>,prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3262) wifi:state: int -> auth (0xb0)[0m
+I (272 wifi:state: auth -> assoc (0x0)
+[0;32mI (3282) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3302) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3302) wifi:security: WPA2-PSK, phy: bgn, rssi: -51[0m
+[0;32mI (3312) wifi:pm start, type: 1[0m
+
+[0;32mI (3312) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3322) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3322) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4332) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4332) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (4342) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4342) main_task: Returned from app_main()[0m
+[0;32mI (9342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9342) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;33mW (18992) mqtt_client: Connection refused, server unavailable[0m
+[0;31mE (18992) mqtt_client: MQTT connect failed[0m
+[0;33mW (18992) PROD_APP: MQTT desconectado[0m
+[0;32mI (19342) mqtt_client: Client force reconnect requested[0m
+[0;32mI (19342) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (24342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (24342) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (34342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (34342) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (34402) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (34402) mqtt_client: MQTT connect failed[0m
+[0;33mW (34402) PROD_APP: MQTT desconectado[0m
+[0;32mI (49742) wifi:<ba-add>idx:0 (ifx:0, 16:60:2b:f9:fc:92), tid:0, ssn:16, winSize:64[0m
+[0;32mI (54342) mqtt_client: Client force reconnect requested[0m
+[0;33mW (54342) PROD_APP: Reconexión MQTT fallida, próximo intento en 20 s[0m
+[0;31mE (64342) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (64342) task_wdt:  - telemetry_task (CPU 0/1)[0m
+[0;31mE (64342) task_wdt: Tasks currently running:[0m
+[0;31mE (64342) task_wdt: CPU 0: telemetry_task[0m
+[0;31mE (64342) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (64342) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400DE22B:0x3FFB1F00 0x400DE788:0x3FFB1F20 0x40083315:0x3FFB1F50 0x4000BFED:0x3FFCB7A0 0x4008A37B:0x3FFCB7B0 0x400DE4A6:0x3FFCB7D0 0x400D7E68:0x3FFCB810 0x40089FD9:0x3FFCB870
+
+[0;31mE (64342) task_wdt: Aborting.[0m
+[0;31mE (64342) task_wdt: Print CPU 1 backtrace[0m
+
+
+
+
+Backtrace: 0x400881f3:0x3ffbb760 0x400d3713:0x3ffbb780 0x4008b09d:0x3ffbb7a0 0x40089fd9:0x3ffbb7c0
+
+
+
+
+ELF file SHA256: 233ae9bb0
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25734h (153396) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003575c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003969c vaddr=40080000 size=0697ch ( 27004) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5c0h (652736) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5e8 vaddr=4008697c size=10b14h ( 68372) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  233ae9bb0...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (602) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc0838, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (802) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI(802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (812) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (822) wifi:tate: init -> auth (0xb0)[0m
+[0;32mI (822) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (832) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (842) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (852) wifi:new:<6,0>, old:<6,0>, ap:<2525>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (852) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;33mW (3262) PROD_APP: WiFi desconectado, reconectando...[0m
+[0;32mI (3272) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3272) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3282) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3292) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3312) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (3312) wifi:security: WPA2-PSK, phy: bgn, rssi: -52[0m
+[0;32mI (3312) wifi:pm start, type: 1[0m
+
+[0;32mI (3312) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3412) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3412) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4322) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (4322) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (4332) PROD_APP: Configuración MQTT enviada al driver...[0m
+[0;32mI (4332) main_task: Returned from app_main()[0m
+[0;32mI (9332) mqtt_client: Client force reconnect requested[0m
+[0;33mW (9332) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;33mW (14782) mqtt_client: Connection refused, server unavailable[0m
+[0;31mE (14792) mqtt_client: MQTT connect failed[0m
+[0;33mW (14792) PROD_APP: MQTT desconectado[0m
+[0;32mI (19332) mqtt_client: Client force reconnect requested[0m
+[0;32mI (19332) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (24332) mqtt_client: Client force reconnect requested[0m
+[0;33mW (24332) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (34332) mqtt_client: Client force reconnect requested[0m
+[0;33mW (34332) PROD_APP: Reconexión MQTT fallida, próximo intento en 10 s[0m
+[0;31mE (34502) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (34502) mqtt_client: MQTT connect failed[0m
+[0;33mW (34502) PROD_APP: MQTT desconectado[0m

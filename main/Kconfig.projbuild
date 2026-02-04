@@ -1,0 +1,20 @@
+# put here your custom config value
+menu "Example Configuration"
+config ESP_WIFI_SSID
+    string "WiFi SSID (default si NVS vacío)"
+    default "myssid"
+    help
+        SSID por defecto si no hay credenciales en NVS.
+
+config ESP_WIFI_PASSWORD
+    string "WiFi Password (default si NVS vacío)"
+    default "mypassword"
+    help
+        Contraseña WiFi por defecto.
+
+config APP_OTA_ENABLE
+    bool "Habilitar OTA (requiere Partition Table = Two OTA)"
+    default n
+    help
+        Incluye ota_start_from_url() y requiere tabla de particiones OTA en menuconfig.
+endmenu

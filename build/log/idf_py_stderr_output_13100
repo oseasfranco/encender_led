@@ -1,0 +1,385 @@
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM3 instead...[0m
+[0;33m--- esp-idf-monitor 1.9.0 on \\.\COM3 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4012e76e: [0;33mdns_check_entry[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m1116[0m
+[0m--- 0x4012e9ab: [0;33mdns_check_entries[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m1201[0m
+[0m--- 0x4012f2cf: [0;33mdns_tmr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m446[0m
+[0m--- 0x4012f32b: [0;33mdns_timeout_cb[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m430[0m
+[0m--- 0x40135ff9: [0;33msys_check_timeouts[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m403[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4000bfed: [0;33m_xtos_set_intlevel[0m[0m in [0;32mROM[0m
+[0m--- 0x4008a37b: [0;33mvPortClearInterruptMaskFromISR[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m560[0m
+[0m--- (inlined by) [0;33mvPortExitCritical[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m505[0m
+[0m--- 0x4008e522: [0;33mvPortExitCriticalSafe[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m596[0m
+[0m--- (inlined by) [0;33mmulti_heap_internal_unlock[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/multi_heap.c[0m[0m:[1;31m171[0m
+[0m--- 0x4008e56e: [0;33mmulti_heap_malloc_impl[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/multi_heap.c[0m[0m:[1;31m219[0m
+[0m--- 0x400821f5: [0;33maligned_or_unaligned_alloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps_base.c[0m[0m:[1;31m77[0m
+[0m--- 0x40082301: [0;33mheap_caps_aligned_alloc_base[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps_base.c[0m[0m:[1;31m150[0m
+[0m--- 0x40082331: [0;33mheap_caps_malloc_base[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps_base.c[0m[0m:[1;31m170[0m
+[0m--- 0x40081ff0: [0;33mheap_caps_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps.c[0m[0m:[1;31m84[0m
+[0m--- 0x40082025: [0;33mheap_caps_malloc_default[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps.c[0m[0m:[1;31m110[0m
+[0m--- 0x40091275: [0;33mmalloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/newlib/heap.c[0m[0m:[1;31m24[0m
+[0m--- 0x4012f50c: [0;33mmem_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/mem.c[0m[0m:[1;31m209[0m
+[0m--- 0x4012f59f: [0;33mdo_memp_malloc_pool[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m254[0m
+[0m--- 0x4012f60a: [0;33mmemp_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m350[0m
+[0m--- 0x40135e45: [0;33msys_timeout_abs[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m192[0m
+[0m--- 0x40135f02: [0;33msys_timeout[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m317[0m
+[0m--- 0x4012f309: [0;33mdns_tmr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m455[0m
+[0m--- 0x4012f32b: [0;33mdns_timeout_cb[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m430[0m
+[0m--- 0x40135ff9: [0;33msys_check_timeouts[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m403[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x40081ff2: [0;33mheap_caps_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps.c[0m[0m:[1;31m84[0m
+[0m--- 0x40082025: [0;33mheap_caps_malloc_default[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps.c[0m[0m:[1;31m110[0m
+[0m--- 0x40091275: [0;33mmalloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/newlib/heap.c[0m[0m:[1;31m24[0m
+[0m--- 0x4012f50c: [0;33mmem_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/mem.c[0m[0m:[1;31m209[0m
+[0m--- 0x4012f59f: [0;33mdo_memp_malloc_pool[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m254[0m
+[0m--- 0x4012f60a: [0;33mmemp_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m350[0m
+[0m--- 0x40135e45: [0;33msys_timeout_abs[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m192[0m
+[0m--- 0x40135f02: [0;33msys_timeout[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m317[0m
+[0m--- 0x4012f309: [0;33mdns_tmr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m455[0m
+[0m--- 0x4012f32b: [0;33mdns_timeout_cb[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m430[0m
+[0m--- 0x40135ff9: [0;33msys_check_timeouts[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m403[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x40135fc5: [0;33msys_untimeout[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m354[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4000bfed: [0;33m_xtos_set_intlevel[0m[0m in [0;32mROM[0m
+[0m--- 0x4008a37b: [0;33mvPortClearInterruptMaskFromISR[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m560[0m
+[0m--- (inlined by) [0;33mvPortExitCritical[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m505[0m
+[0m--- 0x4008e522: [0;33mvPortExitCriticalSafe[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m596[0m
+[0m--- (inlined by) [0;33mmulti_heap_internal_unlock[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/multi_heap.c[0m[0m:[1;31m171[0m
+[0m--- 0x4008e56e: [0;33mmulti_heap_malloc_impl[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/multi_heap.c[0m[0m:[1;31m219[0m
+[0m--- 0x400821f5: [0;33maligned_or_unaligned_alloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps_base.c[0m[0m:[1;31m77[0m
+[0m--- 0x40082301: [0;33mheap_caps_aligned_alloc_base[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps_base.c[0m[0m:[1;31m150[0m
+[0m--- 0x40082331: [0;33mheap_caps_malloc_base[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps_base.c[0m[0m:[1;31m170[0m
+[0m--- 0x40081ff0: [0;33mheap_caps_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps.c[0m[0m:[1;31m84[0m
+[0m--- 0x40082025: [0;33mheap_caps_malloc_default[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps.c[0m[0m:[1;31m110[0m
+[0m--- 0x40091275: [0;33mmalloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/newlib/heap.c[0m[0m:[1;31m24[0m
+[0m--- 0x4012f50c: [0;33mmem_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/mem.c[0m[0m:[1;31m209[0m
+[0m--- 0x4012f59f: [0;33mdo_memp_malloc_pool[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m254[0m
+[0m--- 0x4012f60a: [0;33mmemp_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m350[0m
+[0m--- 0x40135e45: [0;33msys_timeout_abs[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m192[0m
+[0m--- 0x40135f02: [0;33msys_timeout[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m317[0m
+[0m--- 0x4012f309: [0;33mdns_tmr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m455[0m
+[0m--- 0x4012f32b: [0;33mdns_timeout_cb[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m430[0m
+[0m--- 0x40135ff9: [0;33msys_check_timeouts[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m403[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4012f2fd: [0;33mdns_tmr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m454[0m
+[0m--- 0x4012f32b: [0;33mdns_timeout_cb[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m430[0m
+[0m--- 0x40135ff9: [0;33msys_check_timeouts[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m403[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x40135fcb: [0;33msys_check_timeouts[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m372[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4008a37b: [0;33mvPortClearInterruptMaskFromISR[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m560[0m
+[0m--- (inlined by) [0;33mvPortExitCritical[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m505[0m
+[0m--- 0x400859da: [0;33mvPortExitCriticalSafe[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m596[0m
+[0m--- (inlined by) [0;33mtimer_list_unlock[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer.c[0m[0m:[1;31m406[0m
+[0m--- 0x4012acb3: [0;33mtimer_process_alarm[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer.c[0m[0m:[1;31m473[0m
+[0m--- 0x4012acc9: [0;33mtimer_task[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer.c[0m[0m:[1;31m482[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4000bfed: [0;33m_xtos_set_intlevel[0m[0m in [0;32mROM[0m
+[0m--- 0x4008a37b: [0;33mvPortClearInterruptMaskFromISR[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m560[0m
+[0m--- (inlined by) [0;33mvPortExitCritical[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m505[0m
+[0m--- 0x400899c7: [0;33mxQueueGenericSend[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1056[0m
+[0m--- 0x4013eabe: [0;33msys_mutex_unlock[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/port/freertos/sys_arch.c[0m[0m:[1;31m77[0m
+[0m--- 0x4013ee02: [0;33msys_arch_unprotect[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/port/freertos/sys_arch.c[0m[0m:[1;31m483[0m
+[0m--- 0x4012f5c1: [0;33mdo_memp_malloc_pool[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m288[0m
+[0m--- 0x4012f60a: [0;33mmemp_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m350[0m
+[0m--- 0x40135e45: [0;33msys_timeout_abs[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m192[0m
+[0m--- 0x40135f02: [0;33msys_timeout[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m317[0m
+[0m--- 0x4012f309: [0;33mdns_tmr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m455[0m
+[0m--- 0x4012f32b: [0;33mdns_timeout_cb[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m430[0m
+[0m--- 0x40135ff9: [0;33msys_check_timeouts[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m403[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4000bfed: [0;33m_xtos_set_intlevel[0m[0m in [0;32mROM[0m
+[0m--- 0x4008a37b: [0;33mvPortClearInterruptMaskFromISR[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m560[0m
+[0m--- (inlined by) [0;33mvPortExitCritical[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m505[0m
+[0m--- 0x4008e522: [0;33mvPortExitCriticalSafe[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m596[0m
+[0m--- (inlined by) [0;33mmulti_heap_internal_unlock[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/multi_heap.c[0m[0m:[1;31m171[0m
+[0m--- 0x4008e56e: [0;33mmulti_heap_malloc_impl[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/multi_heap.c[0m[0m:[1;31m219[0m
+[0m--- 0x400821f5: [0;33maligned_or_unaligned_alloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps_base.c[0m[0m:[1;31m77[0m
+[0m--- 0x40082301: [0;33mheap_caps_aligned_alloc_base[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps_base.c[0m[0m:[1;31m150[0m
+[0m--- 0x40082331: [0;33mheap_caps_malloc_base[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps_base.c[0m[0m:[1;31m170[0m
+[0m--- 0x40081ff0: [0;33mheap_caps_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps.c[0m[0m:[1;31m84[0m
+[0m--- 0x40082025: [0;33mheap_caps_malloc_default[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps.c[0m[0m:[1;31m110[0m
+[0m--- 0x40091275: [0;33mmalloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/newlib/heap.c[0m[0m:[1;31m24[0m
+[0m--- 0x4012f50c: [0;33mmem_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/mem.c[0m[0m:[1;31m209[0m
+[0m--- 0x4012f59f: [0;33mdo_memp_malloc_pool[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m254[0m
+[0m--- 0x4012f60a: [0;33mmemp_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m350[0m
+[0m--- 0x40135e45: [0;33msys_timeout_abs[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m192[0m
+[0m--- 0x40135f02: [0;33msys_timeout[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m317[0m
+[0m--- 0x4012f309: [0;33mdns_tmr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m455[0m
+[0m--- 0x4012f32b: [0;33mdns_timeout_cb[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m430[0m
+[0m--- 0x40135ff9: [0;33msys_check_timeouts[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m403[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x40135f35: [0;33mtcp_timer_needed[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m180[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4013227b: [0;33mtcp_fasttmr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/tcp.c[0m[0m:[1;31m1504[0m
+[0m--- 0x401327e7: [0;33mtcp_tmr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/tcp.c[0m[0m:[1;31m237[0m
+[0m--- 0x40135f3b: [0;33mtcpip_tcp_timer[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m153[0m
+[0m--- 0x40135ff9: [0;33msys_check_timeouts[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m403[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4000bfed: [0;33m_xtos_set_intlevel[0m[0m in [0;32mROM[0m
+[0m--- 0x4008a37b: [0;33mvPortClearInterruptMaskFromISR[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m560[0m
+[0m--- (inlined by) [0;33mvPortExitCritical[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m505[0m
+[0m--- 0x4008e522: [0;33mvPortExitCriticalSafe[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m596[0m
+[0m--- (inlined by) [0;33mmulti_heap_internal_unlock[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/multi_heap.c[0m[0m:[1;31m171[0m
+[0m--- 0x4008e56e: [0;33mmulti_heap_malloc_impl[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/multi_heap.c[0m[0m:[1;31m219[0m
+[0m--- 0x400821f5: [0;33maligned_or_unaligned_alloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps_base.c[0m[0m:[1;31m77[0m
+[0m--- 0x40082301: [0;33mheap_caps_aligned_alloc_base[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps_base.c[0m[0m:[1;31m150[0m
+[0m--- 0x40082331: [0;33mheap_caps_malloc_base[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps_base.c[0m[0m:[1;31m170[0m
+[0m--- 0x40081ff0: [0;33mheap_caps_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps.c[0m[0m:[1;31m84[0m
+[0m--- 0x40082025: [0;33mheap_caps_malloc_default[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/heap_caps.c[0m[0m:[1;31m110[0m
+[0m--- 0x40091275: [0;33mmalloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/newlib/heap.c[0m[0m:[1;31m24[0m
+[0m--- 0x4012f50c: [0;33mmem_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/mem.c[0m[0m:[1;31m209[0m
+[0m--- 0x4012f59f: [0;33mdo_memp_malloc_pool[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m254[0m
+[0m--- 0x4012f60a: [0;33mmemp_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m350[0m
+[0m--- 0x40135e45: [0;33msys_timeout_abs[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m192[0m
+[0m--- 0x40135f02: [0;33msys_timeout[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m317[0m
+[0m--- 0x4012f309: [0;33mdns_tmr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m455[0m
+[0m--- 0x4012f32b: [0;33mdns_timeout_cb[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m430[0m
+[0m--- 0x40135ff9: [0;33msys_check_timeouts[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m403[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4012f613: [0;33mmemp_malloc[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/memp.c[0m[0m:[1;31m355[0m
+[0m--- 0x40135e45: [0;33msys_timeout_abs[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m192[0m
+[0m--- 0x40135f02: [0;33msys_timeout[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m317[0m
+[0m--- 0x4012f309: [0;33mdns_tmr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m455[0m
+[0m--- 0x4012f32b: [0;33mdns_timeout_cb[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/dns.c[0m[0m:[1;31m430[0m
+[0m--- 0x40135ff9: [0;33msys_check_timeouts[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/core/timeouts.c[0m[0m:[1;31m403[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4013edcd: [0;33msys_init[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/port/freertos/sys_arch.c[0m[0m:[1;31m433[0m
+[0m--- 0x4012deba: [0;33mtcpip_timeouts_mbox_fetch[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m109[0m
+[0m--- 0x4012df76: [0;33mtcpip_thread[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/tcpip.c[0m[0m:[1;31m142[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400de22b: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m416[0m
+[0m--- 0x400de788: [0;33mtask_wdt_isr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m507[0m
+[0m--- 0x40083315: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4000bfed: [0;33m_xtos_set_intlevel[0m[0m in [0;32mROM[0m
+[0m--- 0x4008a37b: [0;33mvPortClearInterruptMaskFromISR[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m560[0m
+[0m--- (inlined by) [0;33mvPortExitCritical[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m505[0m
+[0m--- 0x400de4a6: [0;33mesp_task_wdt_reset[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m713[0m
+[0m--- 0x400d7e68: [0;33mtelemetry_task[0m[0m at [0;32mC:/area_trabajo_esp32/encender_led/main/main.c[0m[0m:[1;31m268[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x400881f3: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3713: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008b09d: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4344[0m
+[0m--- 0x40089fd9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m134[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m

@@ -1,0 +1,612 @@
+ets Jun  8 2016 00:22:57�ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Feb  3 2026 15:45:51[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (35) boot: chip revision: v1.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=256f4h (153332) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003571c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=0003965c vaddr=40080000 size=069bch ( 27068) load[0m
+[0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9f5a0h (652704) map[0m
+[0;32mI (398) esp_image: segment 4: paddr=000df5c8 vaddr=400869bc size=10ad4h ( 68308) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (449) cpu_start: Multicore app[0m
+[0;32mI (457) cpu_start: Pro cpu start user code[0m
+[0;32mI (457) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (457) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     app-template[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (470) app_init: Compile time:     Feb  3 2026 15:45:11[0m
+[0;32mI (476) app_init: ELF file SHA256:  568dec185...[0m
+[0;32mI (481) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (496) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (501) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8888 len 00027778 (157 KiB): DRAM[0m
+[0;32mI (520) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (527) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (533) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (541) spi_flash: detected chip: generic[0m
+[0;32mI (544) spi_flash: flash io: dio[0m
+[0;33mW (548) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (562) main_task: Started on CPU0[0m
+[0;32mI (572) main_task: Calling app_main()[0m
+[0;32mI (602) PROD_APP: NVS: credenciales cargadas[0m
+[0;32mI (612) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (622) wifi:wifi driver task: 3ffc07b4, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formating: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 10[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (672) wifi_init: rx ba win: 6[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (672) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (692) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (702) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (712) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (722) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (792) wifi:mode : sta (3c:71:bf:85:a2:bc)[0m
+[0;32mI (802) wifi:enable tsf[0m
+[0;32mI (802) PROD_APP: Esperando WiFi...[0m
+[0;32mI (822) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (822) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (832) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (842) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (852) wifi:connected with Galaxy A10sdc46, aid = 2, channel 6, BW20, bssid = 16:60:2b:f9:fc:92[0m
+[0;32mI (862) wifi:security: WPA2-PSK, phy: bgn, rssi: -32[0m
+[0;32mI (862) wifi:pm start, type: 1[0m
+
+[0;32mI (862) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (962) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (962) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (1872) esp_netif_handlers: sta ip: 192.168.195.79, mask: 255.255.255.0, gw: 192.168.195.152[0m
+[0;32mI (1872) PROD_APP: WiFi conectado, iniciando MQTT...[0m
+[0;32mI (1882) main_task: Returned from app_main()[0m
+[0;32mI (6882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (6882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (11902) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (11902) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (11902) mqtt_client: Error transport connect[0m
+[0;33mW (11902) PROD_APP: MQTT desconectado[0m
+[0;32mI (16882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (16882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (21882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (21882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (26892) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (26892) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (26892) mqtt_client: Error transport connect[0m
+[0;33mW (26892) PROD_APP: MQTT desconectado[0m
+[0;32mI (31882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (31882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (36882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (36882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (41892) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (41892) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (41892) mqtt_client: Error transport connect[0m
+[0;33mW (41892) PROD_APP: MQTT desconectado[0m
+[0;32mI (43562) wifi:<ba-add>idx:0 (ifx:0, 16:60:2b:f9:fc:92), tid:0, ssn:16, winSize:64[0m
+[0;32mI (46882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (46882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (51882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (51882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (57462) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (57462) mqtt_client: MQTT connect failed[0m
+[0;33mW (57462) PROD_APP: MQTT desconectado[0m
+[0;32mI (61882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (61882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (66882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (66882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (71942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (71942) mqtt_client: MQTT connect failed[0m
+[0;33mW (71942) PROD_APP: MQTT desconectado[0m
+[0;32mI (76882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (76882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (81882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (81882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (87162) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (87162) mqtt_client: MQTT connect failed[0m
+[0;33mW (87162) PROD_APP: MQTT desconectado[0m
+[0;32mI (91882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (91882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (96882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (96882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (102112) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (102112) mqtt_client: MQTT connect failed[0m
+[0;33mW (102112) PROD_APP: MQTT desconectado[0m
+[0;32mI (106882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (106882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (111882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (111882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (116942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (116942) mqtt_client: MQTT connect failed[0m
+[0;33mW (116942) PROD_APP: MQTT desconectado[0m
+[0;32mI (121882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (121882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (126882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (126882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (132012) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (132012) mqtt_client: MQTT connect failed[0m
+[0;33mW (132012) PROD_APP: MQTT desconectado[0m
+[0;32mI (136882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (136882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (141882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (141882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (147572) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (147572) mqtt_client: MQTT connect failed[0m
+[0;33mW (147572) PROD_APP: MQTT desconectado[0m
+[0;32mI (151882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (151882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (156882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (156882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (161992) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (161992) mqtt_client: MQTT connect failed[0m
+[0;33mW (161992) PROD_APP: MQTT desconectado[0m
+[0;32mI (166882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (166882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (171882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (171882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (177072) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (177072) mqtt_client: MQTT connect failed[0m
+[0;33mW (177072) PROD_APP: MQTT desconectado[0m
+[0;32mI (181882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (181882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (186882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (186882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (191952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (191952) mqtt_client: MQTT connect failed[0m
+[0;33mW (191952) PROD_APP: MQTT desconectado[0m
+[0;32mI (196882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (196882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (201882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (201882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (207002) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (207002) mqtt_client: MQTT connect failed[0m
+[0;33mW (207002) PROD_APP: MQTT desconectado[0m
+[0;32mI (211882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (211882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (216882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (216882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (221942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (221942) mqtt_client: MQTT connect failed[0m
+[0;33mW (221942) PROD_APP: MQTT desconectado[0m
+[0;32mI (226882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (226882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (231882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (231882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (236942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (236942) mqtt_client: MQTT connect failed[0m
+[0;33mW (236942) PROD_APP: MQTT desconectado[0m
+[0;32mI (241882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (241882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (246882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (246882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (251952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (251952) mqtt_client: MQTT connect failed[0m
+[0;33mW (251952) PROD_APP: MQTT desconectado[0m
+[0;32mI (256882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (256882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (261882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (261882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;32mI (262192) wifi:<ba-add>idx:1 (ifx:0, 16:60:2b:f9:fc:92), tid:6, ssn:16, winSize:64[0m
+[0;31mE (266942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (266942) mqtt_client: MQTT connect failed[0m
+[0;33mW (266942) PROD_APP: MQTT desconectado[0m
+[0;32mI (271882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (271882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (276882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (276882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (281942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (281942) mqtt_client: MQTT connect failed[0m
+[0;33mW (281942) PROD_APP: MQTT desconectado[0m
+[0;32mI (286882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (286882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (291882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (291882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (296942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (296942) mqtt_client: MQTT connect failed[0m
+[0;33mW (296942) PROD_APP: MQTT desconectado[0m
+[0;32mI (301882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (301882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (306882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (306882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (311942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (311942) mqtt_client: MQTT connect failed[0m
+[0;33mW (311942) PROD_APP: MQTT desconectado[0m
+[0;32mI (316882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (316882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (321882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (321882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (326962) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (326962) mqtt_client: MQTT connect failed[0m
+[0;33mW (326962) PROD_APP: MQTT desconectado[0m
+[0;32mI (331882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (331882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (336882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (336882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (341942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (341942) mqtt_client: MQTT connect failed[0m
+[0;33mW (341942) PROD_APP: MQTT desconectado[0m
+[0;32mI (346882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (346882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (351882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (351882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (356952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (356952) mqtt_client: MQTT connect failed[0m
+[0;33mW (356952) PROD_APP: MQTT desconectado[0m
+[0;32mI (361882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (361882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (366882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (366882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (371932) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (371932) mqtt_client: MQTT connect failed[0m
+[0;33mW (371932) PROD_APP: MQTT desconectado[0m
+[0;32mI (376882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (376882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (381882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (381882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (386952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (386952) mqtt_client: MQTT connect failed[0m
+[0;33mW (386952) PROD_APP: MQTT desconectado[0m
+[0;32mI (391882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (391882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (396882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (396882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (401952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (401952) mqtt_client: MQTT connect failed[0m
+[0;33mW (401952) PROD_APP: MQTT desconectado[0m
+[0;32mI (406882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (406882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (411882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (411882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (416952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (416952) mqtt_client: MQTT connect failed[0m
+[0;33mW (416952) PROD_APP: MQTT desconectado[0m
+[0;32mI (421882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (421882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (426882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (426882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (432042) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (432042) mqtt_client: MQTT connect failed[0m
+[0;33mW (432042) PROD_APP: MQTT desconectado[0m
+[0;32mI (436882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (436882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (441882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (441882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (446932) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (446932) mqtt_client: MQTT connect failed[0m
+[0;33mW (446932) PROD_APP: MQTT desconectado[0m
+[0;32mI (451882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (451882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (456882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (456882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (462152) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (462152) mqtt_client: MQTT connect failed[0m
+[0;33mW (462152) PROD_APP: MQTT desconectado[0m
+[0;32mI (466882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (466882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (471882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (471882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (476932) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (476932) mqtt_client: MQTT connect failed[0m
+[0;33mW (476932) PROD_APP: MQTT desconectado[0m
+[0;32mI (481882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (481882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (486882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (486882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (491942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (491942) mqtt_client: MQTT connect failed[0m
+[0;33mW (491942) PROD_APP: MQTT desconectado[0m
+[0;32mI (496882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (496882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (501882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (501882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (506942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (506942) mqtt_client: MQTT connect failed[0m
+[0;33mW (506942) PROD_APP: MQTT desconectado[0m
+[0;32mI (511882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (511882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (516882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (516882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (522152) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (522152) mqtt_client: MQTT connect failed[0m
+[0;33mW (522152) PROD_APP: MQTT desconectado[0m
+[0;32mI (526882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (526882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (531882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (531882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (537112) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (537112) mqtt_client: MQTT connect failed[0m
+[0;33mW (537112) PROD_APP: MQTT desconectado[0m
+[0;32mI (541882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (541882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (546882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (546882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (551942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (551942) mqtt_client: MQTT connect failed[0m
+[0;33mW (551942) PROD_APP: MQTT desconectado[0m
+[0;32mI (556882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (556882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (561882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (561882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (566952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (566952) mqtt_client: MQTT connect failed[0m
+[0;33mW (566952) PROD_APP: MQTT desconectado[0m
+[0;32mI (571882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (571882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (576882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (576882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (582162) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (582162) mqtt_client: MQTT connect failed[0m
+[0;33mW (582162) PROD_APP: MQTT desconectado[0m
+[0;32mI (586882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (586882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (591882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (591882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (597112) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (597112) mqtt_client: MQTT connect failed[0m
+[0;33mW (597112) PROD_APP: MQTT desconectado[0m
+[0;32mI (601882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (601882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (606882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (606882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (611952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (611952) mqtt_client: MQTT connect failed[0m
+[0;33mW (611952) PROD_APP: MQTT desconectado[0m
+[0;32mI (616882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (616882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (621882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (621882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (627012) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (627012) mqtt_client: MQTT connect failed[0m
+[0;33mW (627012) PROD_APP: MQTT desconectado[0m
+[0;32mI (631882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (631882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (636882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (636882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (641942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (641942) mqtt_client: MQTT connect failed[0m
+[0;33mW (641942) PROD_APP: MQTT desconectado[0m
+[0;32mI (646882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (646882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (651882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (651882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (657222) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (657222) mqtt_client: MQTT connect failed[0m
+[0;33mW (657222) PROD_APP: MQTT desconectado[0m
+[0;32mI (661882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (661882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (666882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (666882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (672072) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (672072) mqtt_client: MQTT connect failed[0m
+[0;33mW (672072) PROD_APP: MQTT desconectado[0m
+[0;32mI (676882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (676882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (681882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (681882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (687022) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (687022) mqtt_client: MQTT connect failed[0m
+[0;33mW (687022) PROD_APP: MQTT desconectado[0m
+[0;32mI (691882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (691882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (696882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (696882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (702172) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (702172) mqtt_client: MQTT connect failed[0m
+[0;33mW (702172) PROD_APP: MQTT desconectado[0m
+[0;32mI (706882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (706882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (711882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (711882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (716942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (716942) mqtt_client: MQTT connect failed[0m
+[0;33mW (716942) PROD_APP: MQTT desconectado[0m
+[0;32mI (721882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (721882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (726882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (726882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (731942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (731942) mqtt_client: MQTT connect failed[0m
+[0;33mW (731942) PROD_APP: MQTT desconectado[0m
+[0;32mI (736882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (736882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (741882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (741882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (747022) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (747022) mqtt_client: MQTT connect failed[0m
+[0;33mW (747022) PROD_APP: MQTT desconectado[0m
+[0;32mI (751882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (751882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (756882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (756882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (761982) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (761982) mqtt_client: MQTT connect failed[0m
+[0;33mW (761982) PROD_APP: MQTT desconectado[0m
+[0;32mI (766882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (766882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (771882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (771882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (777132) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (777132) mqtt_client: MQTT connect failed[0m
+[0;33mW (777132) PROD_APP: MQTT desconectado[0m
+[0;32mI (781882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (781882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (786882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (786882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (791942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (791942) mqtt_client: MQTT connect failed[0m
+[0;33mW (791942) PROD_APP: MQTT desconectado[0m
+[0;32mI (796882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (796882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (801882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (801882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (806952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (806952) mqtt_client: MQTT connect failed[0m
+[0;33mW (806952) PROD_APP: MQTT desconectado[0m
+[0;32mI (811882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (811882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (816882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (816882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (821982) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (821982) mqtt_client: MQTT connect failed[0m
+[0;33mW (821982) PROD_APP: MQTT desconectado[0m
+[0;32mI (826882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (826882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (831882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (831882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (837042) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (837042) mqtt_client: MQTT connect failed[0m
+[0;33mW (837042) PROD_APP: MQTT desconectado[0m
+[0;32mI (841882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (841882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (846882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (846882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (851952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (851952) mqtt_client: MQTT connect failed[0m
+[0;33mW (851952) PROD_APP: MQTT desconectado[0m
+[0;32mI (856882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (856882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (861882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (861882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (866952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (866952) mqtt_client: MQTT connect failed[0m
+[0;33mW (866952) PROD_APP: MQTT desconectado[0m
+[0;32mI (871882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (871882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (876882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (876882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (881992) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (881992) mqtt_client: MQTT connect failed[0m
+[0;33mW (881992) PROD_APP: MQTT desconectado[0m
+[0;32mI (886882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (886882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (891882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (891882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (897142) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (897142) mqtt_client: MQTT connect failed[0m
+[0;33mW (897142) PROD_APP: MQTT desconectado[0m
+[0;32mI (901882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (901882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (906882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (906882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (912092) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (912092) mqtt_client: MQTT connect failed[0m
+[0;33mW (912092) PROD_APP: MQTT desconectado[0m
+[0;32mI (916882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (916882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (921882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (921882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (926942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (926942) mqtt_client: MQTT connect failed[0m
+[0;33mW (926942) PROD_APP: MQTT desconectado[0m
+[0;32mI (931882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (931882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (936882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (936882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (941942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (941942) mqtt_client: MQTT connect failed[0m
+[0;33mW (941942) PROD_APP: MQTT desconectado[0m
+[0;32mI (946882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (946882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (951882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (951882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (956942) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (956942) mqtt_client: MQTT connect failed[0m
+[0;33mW (956942) PROD_APP: MQTT desconectado[0m
+[0;32mI (961882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (961882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (966882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (966882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (972102) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (972102) mqtt_client: MQTT connect failed[0m
+[0;33mW (972102) PROD_APP: MQTT desconectado[0m
+[0;32mI (976882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (976882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (981882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (981882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (987052) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (987052) mqtt_client: MQTT connect failed[0m
+[0;33mW (987052) PROD_APP: MQTT desconectado[0m
+[0;32mI (991882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (991882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (996882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (996882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (1002002) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (1002002) mqtt_client: MQTT connect failed[0m
+[0;33mW (1002002) PROD_APP: MQTT desconectado[0m
+[0;32mI (1006882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1006882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (1011882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (1011882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (1016952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (1016952) mqtt_client: MQTT connect failed[0m
+[0;33mW (1016952) PROD_APP: MQTT desconectado[0m
+[0;32mI (1021882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1021882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (1026882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (1026882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (1031952) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (1031952) mqtt_client: MQTT connect failed[0m
+[0;33mW (1031952) PROD_APP: MQTT desconectado[0m
+[0;32mI (1036882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1036882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (1041882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (1041882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (1046932) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (1046932) mqtt_client: MQTT connect failed[0m
+[0;33mW (1046932) PROD_APP: MQTT desconectado[0m
+[0;32mI (1051882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1051882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (1056882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (1056882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (1062012) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (1062012) mqtt_client: MQTT connect failed[0m
+[0;33mW (1062012) PROD_APP: MQTT desconectado[0m
+[0;32mI (1066882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1066882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (1071882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (1071882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (1077162) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (1077162) mqtt_client: MQTT connect failed[0m
+[0;33mW (1077162) PROD_APP: MQTT desconectado[0m
+[0;32mI (1081882) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1081882) PROD_APP: Reconexión MQTT solicitada[0m
+[0;32mI (1086882) mqtt_client: Client force reconnect requested[0m
+[0;33mW (1086882) PROD_APP: Reconexión MQTT fallida, próximo intento en 5 s[0m
+[0;31mE (1092212) mqtt_client: esp_mqtt_connect: mqtt_message_receive() returned 0[0m
+[0;31mE (1092212) mqtt_client: MQTT connect fail
